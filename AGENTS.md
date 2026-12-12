@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep this app on Lovable's TanStack Start framework; the uploaded brief's standalone Vite setup does not override the supported runtime.
